@@ -45,7 +45,7 @@ spectroInputButton.addEventListener('click', async function() {
 })
 
 
-changeTextSteno.addEventListener('click', async function() { // this is for the start puzzle
+stenoButton.addEventListener('click', async function() { // this is for the start puzzle
 	stenoText.textContent = "go to this url and download the photo, that will start the puzzle (lowkey ez) > https://www.mediafire.com/view/gu7nl12l382905q/stenoPuzzle.jpg/file";
 	console.log("started timer");
 	await sleep(15000);
@@ -53,7 +53,7 @@ changeTextSteno.addEventListener('click', async function() { // this is for the 
 
 })
 
-isItRightStenoGuys.addEventListener('click', async function() {
+stenoInputButton.addEventListener('click', async function() {
 	const input = stenoInput.value;
 
 	if (input === "") {
@@ -66,7 +66,6 @@ isItRightStenoGuys.addEventListener('click', async function() {
 		for (let i = 0; i < 5; i++) {
 			alert("WOOOO YOU GOT IT");
 		}
-		await rickroll.play();
 		rickroll.pause();
 		rickroll.style.display = 'none';
 	} else if (input === "hitler") {
