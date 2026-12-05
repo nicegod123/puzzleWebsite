@@ -1,4 +1,4 @@
-import os
+import os, sys
 
 cmdStream = os.popen("git add .")
 
@@ -10,3 +10,7 @@ cmdStream = os.popen(f"git commit -m {commitName}")
 print(cmdStream)
 
 cmdStream = os.popen("git push")
+
+print(cmdStream)
+
+sys.exit()
