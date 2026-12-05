@@ -1,3 +1,5 @@
+const rickroll = document.getElementById("bgVid");
+
 const stenoButton = document.getElementById("changeTextSteno");
 const stenoText = document.getElementById("stenoText");
 const stenoInput = document.getElementById("isItRightSteno");
@@ -32,6 +34,8 @@ spectroInputButton.addEventListener('click', async function() {
 		for (let i = 0; i < 5; i++) {
 			alert("WOOOO YOU GOT IT");
 		}
+		rickroll.play();
+
 	} else if (input === "hitler") {
 		alert("ok, but its not");
 	}  else {
@@ -62,6 +66,7 @@ isItRightStenoGuys.addEventListener('click', async function() {
 		for (let i = 0; i < 5; i++) {
 			alert("WOOOO YOU GOT IT");
 		}
+		rickroll.play();
 	} else if (input === "hitler") {
 		alert("ok, but its not");
 	}  else {
