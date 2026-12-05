@@ -1,0 +1,49 @@
+connect html and css files
+<link rel="stylesheet" href="style.css">
+
+connect html and js
+
+	emmet
+	script:src (<script src="script.js"></script>)
+	src="path to js" (<script src="path to js"></script>)
+
+	non
+	<script src="path to js"></script>
+
+button
+	
+	emmet
+	button#Button Name{text on button}
+
+	non
+	<button id="Button Name">text on button</button>
+
+
+	in js
+	const any name for var for this its button = document.getElementById("Button Name");
+
+	button.addEventListener('click', function(){
+
+		stuff to do with button like
+
+		document.body.style.backgroundColor = color for bg
+
+	});
+
+
+change bg
+	
+	in css
+	body {
+		background-color: color;
+	}
+
+link html files
+	
+	emmet
+	a[href="html filename"]{what the text will say}
+
+	non
+	<a href="html filename">what the text will say</a>
+
+all <a> is now style="font-size: 40; text-align: center;"
