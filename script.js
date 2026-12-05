@@ -66,7 +66,9 @@ isItRightStenoGuys.addEventListener('click', async function() {
 		for (let i = 0; i < 5; i++) {
 			alert("WOOOO YOU GOT IT");
 		}
-		rickroll.play();
+		await rickroll.play();
+		rickroll.pause();
+		rickroll.style.display = 'none';
 	} else if (input === "hitler") {
 		alert("ok, but its not");
 	}  else {
