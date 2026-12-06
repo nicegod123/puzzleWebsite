@@ -144,5 +144,6 @@ function sleep(ms) {
 rickroll.addEventListener('ended', function() {
     rickroll.style.display = 'none';
     headerText.textContent = "matteo asked me to put this"
+    stenoText.textContent = "scroll down"
 })
 
