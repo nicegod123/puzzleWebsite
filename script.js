@@ -23,6 +23,9 @@ const frameText = document.getElementById("frameText")
 const frameInput = document.getElementById("isItRightFrame")
 const frameInputButton = document.getElementById("isItRightFrameGuys")
 
+// extras
+const headerText = document.getElementById("afterRickroll")
+
 // ==========================================
 // 2. KEYS & TARGETS
 // ==========================================
@@ -140,4 +143,5 @@ function sleep(ms) {
 
 rickroll.addEventListener('ended', function() {
     rickroll.style.display = 'none';
+    headerText.textContent = "that was matteos idea not me (me - river)"
 })
