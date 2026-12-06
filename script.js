@@ -1,4 +1,7 @@
 const rickroll = document.getElementById("bgVid");
+rickroll.addEventListener('ended', function() {
+    rickroll.style.display = 'none';
+});
 
 const stenoButton = document.getElementById("changeTextSteno");
 const stenoText = document.getElementById("stenoText");
