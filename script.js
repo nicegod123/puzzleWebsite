@@ -1,3 +1,5 @@
+// some parts are vibe coded, but others are not. also if you are not river, then, WHO ARE YOU
+
 // ==========================================
 // 1. ELEMENT SELECTORS
 // ==========================================
@@ -135,3 +137,7 @@ stenoInputButton.addEventListener('click', async function() {
 function sleep(ms) {
     return new Promise(resolve => setTimeout(resolve, ms));
 }
+
+rickroll.addEventListener('ended', function() {
+    rickroll.style.display = 'none';
+})
