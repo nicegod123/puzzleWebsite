@@ -143,5 +143,6 @@ function sleep(ms) {
 
 rickroll.addEventListener('ended', function() {
     rickroll.style.display = 'none';
-    headerText.textContent = "that was matteos idea not me (me - river)"
+    headerText.textContent = "matteo asked me to put this"
 })
+
