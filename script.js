@@ -34,8 +34,8 @@ spectroInputButton.addEventListener('click', async function() {
 		for (let i = 0; i < 5; i++) {
 			alert("WOOOO YOU GOT IT");
 		}
-		rickroll.pause();
-		rickroll.style.display = 'none';
+		rickroll.style.display = 'block';
+		rickroll.play();
 
 	} else if (input === "hitler") {
 		alert("ok, but its not");
@@ -67,8 +67,8 @@ stenoInputButton.addEventListener('click', async function() {
 		for (let i = 0; i < 5; i++) {
 			alert("WOOOO YOU GOT IT");
 		}
-		rickroll.pause();
-		rickroll.style.display = 'none';
+		rickroll.style.display = 'block';
+		rickroll.play();
 	} else if (input === "hitler") {
 		alert("ok, but its not");
 	}  else {
